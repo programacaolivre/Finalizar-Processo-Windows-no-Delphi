@@ -36,7 +36,7 @@ Projeto VCL prático e compilável demonstrando como encerrar processos no Windo
 
 1. Clone ou baixe este repositório:
    ```bash
-   git clone [https://github.com](https://github.com/programacaolivre/Finalizar-Processo-Windows-no-Delphi.git)
+   git clone https://github.com](https://github.com/programacaolivre/Finalizar-Processo-Windows-no-Delphi.git
    ```
 2. Abra o arquivo `.dproj` no seu Delphi (`F11` / `Ctrl + F9`) e execute (`F9`).
 3. **Para testar o Método 1 (PID):**

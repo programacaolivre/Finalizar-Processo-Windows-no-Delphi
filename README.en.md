@@ -36,7 +36,7 @@ Practical and compilable VCL project demonstrating how to safely terminate Windo
 
 1. Clone or download this repository:
    ```bash
-   git clone [https://github.com](https://github.com/programacaolivre/Finalizar-Processo-Windows-no-Delphi.git)
+   git clone https://github.com/programacaolivre/Finalizar-Processo-Windows-no-Delphi.git
    ```
 2. Open the `.dproj` file in your Delphi IDE (`F11` / `Ctrl + F9`) and run (`F9`).
 3. **To test Method 1 (PID):**
